@@ -1,0 +1,10 @@
+/*HTML:<div class="loader"></div>*/
+.loader{
+    width: 20px;
+    aspect-ratio: 1;
+    background-color: #25b09b;
+    box-shadow: 0 0 60px #25b09b;
+    transform: translate(-80px);
+    clip-path: inset(0);
+    
+};
